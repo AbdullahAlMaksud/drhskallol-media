@@ -1,6 +1,6 @@
 {
   "source": "https://drhskallol.com/",
-  "baseUrl": "https://raw.githubusercontent.com/AbdullahAlMaksud/drhskallol-monorepo/codex/media-assets/public",
+  "baseUrl": "https://raw.githubusercontent.com/AbdullahAlMaksud/drhskallol-media/codex/media-assets/public",
   "modules": {
     "about": "about/index.json",
     "services": [

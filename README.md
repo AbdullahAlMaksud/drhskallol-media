@@ -2,7 +2,7 @@
 
 Source-matched images and content manifests, grouped by module.
 
-Raw base: https://raw.githubusercontent.com/AbdullahAlMaksud/drhskallol-monorepo/codex/media-assets/public
+Raw base: https://raw.githubusercontent.com/AbdullahAlMaksud/drhskallol-media/codex/media-assets/public
 
 - `public/about/`: profile image and original biography
 - `public/services/<slug>/`: procedure images and full service content
