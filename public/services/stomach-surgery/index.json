@@ -1,0 +1,99 @@
+{
+  "slug": "stomach-surgery",
+  "title": "Stomach Surgery",
+  "shortDescription": "A gastric bypass is where surgical staples are used to create a small pouch at the top of the stomach. The pouch is then connected to your small intestine, missing out (bypassing) the rest of the stomach. This means it takes less food to make you feel full and you'll absorb fewer calories from the food you eat. Read More",
+  "sections": [
+    {
+      "title": "Total Gastrectomy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A total gastrectomy is a medical procedure where all of the stomach is surgically removed and a communication between oesophagus (the food pipe) and jejunum (proximal part of small bowel) is established"
+        },
+        {
+          "type": "paragraph",
+          "text": "."
+        },
+        {
+          "type": "image",
+          "url": "services/stomach-surgery/stomach1.jpg",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "When a gastrectomy is needed"
+        },
+        {
+          "type": "paragraph",
+          "text": "A total gastrectomy is often used to treat stomach cancer."
+        }
+      ]
+    },
+    {
+      "title": "Partial gastrectomy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A partial gastrectomy is a medical procedure where part of the stomach (usually lower) is surgically removed and a communication between upper stomach and jejunum (proximal part of small bowel) is established."
+        },
+        {
+          "type": "image",
+          "url": "services/stomach-surgery/stomach2.jpg",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "When partial gastrectomy is done"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Stomach cancer"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Life-threatening obesity"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Stomach ulcers (peptic ulcers)"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Non-cancerous tumours"
+        }
+      ]
+    },
+    {
+      "title": "Esophago gastrectomy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "It is a medical procedure where the lower part of esophagus and part or whole of the stomach is surgically removed and a communication between mid or lower esophagus and jejunum (proximal part of small bowel) is established. Usually the anastomosis is done inside the chest."
+        },
+        {
+          "type": "image",
+          "url": "services/stomach-surgery/stomach3.jpg",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "When an esophago-gastrectomy is done"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Cancer involving lower part of the esophagus."
+        },
+        {
+          "type": "paragraph",
+          "text": "· Caner at gastr-esophageal junction."
+        },
+        {
+          "type": "paragraph",
+          "text": "· Cancer at upper part of the stomach very near to or involving the lower part the esophagus."
+        }
+      ]
+    }
+  ],
+  "bannerImage": "services/stomach-surgery/stomach1.jpg",
+  "order": 2
+}

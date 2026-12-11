@@ -1,0 +1,229 @@
+{
+  "slug": "colorectal-surgery",
+  "title": "Colorectal Surgery",
+  "shortDescription": "Colorectal surgery is a field in medicine dealing with disorders of the rectum, anus, and colon. The field is also known as proctology, but this term is now used infrequently within medicine and is most often employed to identify practices relating to the anus and rectum in particular. Read More",
+  "sections": [
+    {
+      "title": "Right hemicolectomy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A colectomy procedure to remove one side of the colon is called hemicolectomy. A right hemicolectomy, involves removing the right side of the colon and attaching the small intestine to the remaining portion of the colon."
+        },
+        {
+          "type": "image",
+          "url": "services/colorectal-surgery/right-hemicolectomy.jpg",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "Why it is done"
+        },
+        {
+          "type": "paragraph",
+          "text": "This procedure is done if your colon has been affected by a condition or has become cancerous. Some common conditions treated by a right hemicolectomy include:"
+        },
+        {
+          "type": "paragraph",
+          "text": "· cancer of your colon or bowel"
+        },
+        {
+          "type": "paragraph",
+          "text": "· trauma or injury to your abdominal area"
+        },
+        {
+          "type": "paragraph",
+          "text": "· inflammatory bowel disease (IBD), such as ulcerative colitis or Crohn’s disease"
+        },
+        {
+          "type": "paragraph",
+          "text": "· polyps, or tissue growths in your colon that can become cancerous"
+        },
+        {
+          "type": "paragraph",
+          "text": "· diverticulitis, which happens when diverticula (small pouches) in your colon get infected or inflamed"
+        }
+      ]
+    },
+    {
+      "title": "Left hemicolectomy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A left hemicolectomy involves removing the left side of the colon and attaching the remaining parts of the colon."
+        },
+        {
+          "type": "image",
+          "url": "services/colorectal-surgery/left-hemicolectomy.jpg",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "Why it is done"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Left-side colon cancer without metastasis"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Left-side colon cancer with metastasis with complications such as bleeding or obstruction"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Left colonic malignant polyp (T1 lesion) that, after polypectomy, reveals high-risk pathologic features suggesting a high possibility of lymph node metastasis"
+        },
+        {
+          "type": "paragraph",
+          "text": "· High-risk premalignant polyps of the left colon that are not amenable to endoscopic polypectomy"
+        },
+        {
+          "type": "paragraph",
+          "text": "· High-risk benign polyps that are not amenable to endoscopic polypectomy (eg, large tubulovillous adenoma)"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Carcinoid of the left colon"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Ischemic colitis"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Noniatrogenic trauma with perforation (eg, gunshot injury to the abdomen causing colonic perforation)"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Iatrogenic trauma (eg, perforation during colonoscopy)"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Lower gastrointestinal bleeding, localized to the left colon"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Chronic diverticular disease, most commonly of the sigmoid colon"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Sigmoid volvulus"
+        }
+      ]
+    },
+    {
+      "title": "Anterior resection",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The left side of the large bowel (illustration right) is removed and the colon joined to the remaining portion of rectum with staples or stitches. This can be done by either laparoscopic (keyhole) or open surgery."
+        },
+        {
+          "type": "image",
+          "url": "services/colorectal-surgery/anterior-resection.jpg",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "As with any bowel surgery with a join there is a small chance of leakage from the join after the procedure which is between 5-12% depending on how low the join is. Where there is a higher risk of leakage (Operations with a low join or significant previous surgery) a temporary stoma is made. This is usually only needed for a period of about six weeks."
+        },
+        {
+          "type": "heading",
+          "text": "Why it is done"
+        },
+        {
+          "type": "paragraph",
+          "text": "For rectal tumours which are at least 6 cm away from the anal verge."
+        },
+        {
+          "type": "heading",
+          "text": "What is a Total Mesorectal excision (TME)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Total mesorectal excision (TME) is a common procedure used in the treatment of rectal cancer in which a significant length of the bowel around the tumor along with the mesorectum (the fibrofatty tissue around the rectum) is removed. It helps to prevent coming back of the rectal tumour locally which is a major concern of rectal cancer. It is usually done as a part of a low anterior resection for tumors of the middle and the lower rectum. It is now considered the gold standard for tumors of the middle and lower rectum."
+        },
+        {
+          "type": "heading",
+          "text": "Why TME is important ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "It helps to keep the circumferential resection margin of the excised part free of tumour, which very much essential to prevent local recurrence. Evidence suggests that a circumferential resection margin of 1 mm or less adversely affects cancer-specific survival, local recurrence, and distant metastasis."
+        }
+      ]
+    },
+    {
+      "title": "Abdomino perineal resection",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An abdominoperineal resection (APR) is a surgery in which the anus, rectum and sigmoid colon are removed. It is most often used to treat rectal cancers located very low in the rectum. Often this surgery occurs after radiation and/or chemotherapy treatments are completed."
+        },
+        {
+          "type": "image",
+          "url": "services/colorectal-surgery/abdomino-perineal-resection.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Stapled haemorrhoidopexy (Longo operation)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Longo surgery is procedure to treat advanced, stage III-IV haemorrhoids. During the procedure, the excess mucosal cylinder causing the prolapse is removed by circular excision on the mucosa of the last section of the rectum."
+        },
+        {
+          "type": "image",
+          "url": "services/colorectal-surgery/stapled-haemorrhoidopexy.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Lateral internal sphichterotomy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lateral internal sphincterotomy is an operation to treat an anal fissure, a tear in the opening of the anus that can cause pain, itching, and bleeding. Anal fissures are caused by spasm of the anal muscles and can cause anal pain that can be quite severe, usually during and after a bowel movement."
+        },
+        {
+          "type": "image",
+          "url": "services/colorectal-surgery/lateral-internal-sphichterotomy.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Fistula surgery",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An anal fistula is a small tunnel that connects an abscess, an infected cavity in the anus, to an opening on the skin around the anus. There are different types of fistula surgery according to its types"
+        },
+        {
+          "type": "image",
+          "url": "services/colorectal-surgery/fistula-surgery.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Stapled transanal rectal resection (STARR) procedure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The stapled transanal rectal resection (STARR) has recently been recommended for patients with obstructed defecation syndrome (ODS) caused by rectocele and rectal wall intussusception. The aim of STARR is to correct the mechanical outlet obstruction using a stapler device for endorectal resection of the distal rectum."
+        },
+        {
+          "type": "image",
+          "url": "services/colorectal-surgery/stapled-transanal-rectal-resection-starr-procedure.jpg",
+          "alt": ""
+        }
+      ]
+    }
+  ],
+  "bannerImage": "services/colorectal-surgery/right-hemicolectomy.jpg",
+  "order": 3
+}

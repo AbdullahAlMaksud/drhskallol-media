@@ -1,0 +1,27 @@
+{
+  "slug": "cytoreductive-surgery",
+  "title": "Cytoreductive Surgery",
+  "shortDescription": "Cytoreductive surgery (CRS), or debulking, is a complex procedure designed to remove all visible tumors within the abdomen and pelvis for cancers that have spread, such as ovarian, colorectal, or peritoneal mesothelioma",
+  "sections": [
+    {
+      "title": "Cytoreductive surgery",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cytoreductive surgery (CRS), or debulking, is a complex procedure designed to remove all visible tumors within the abdomen and pelvis for cancers that have spread, such as ovarian, colorectal, or peritoneal mesothelioma"
+        },
+        {
+          "type": "image",
+          "url": "services/cytoreductive-surgery/crs-1.png",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "The successful treatment of peritoneal surface malignancy requires a comprehensive management plan that utilizes cytoreductive surgery (CRS) and perioperative chemotherapy. In addition, proper patient selection is mandatory. Complete resection of all visible malignancy is essential for treatment of peritoneal surface malignancy to result in long-term survival. Up to five peritonectomy procedures may be required (5). The visceral resections and parietal peritonectomy procedures that one must utilize to adequately resect all visible evidence of disease are illustrated below (Table 1). Their utilization depends on the distribution and extent of invasion of the malignancy disseminated within the peritoneal space. Normal peritoneum is not excised, only that which is implanted by cancer."
+        }
+      ]
+    }
+  ],
+  "bannerImage": "services/cytoreductive-surgery/crs-1.png",
+  "order": 6
+}

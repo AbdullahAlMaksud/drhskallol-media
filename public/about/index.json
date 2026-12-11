@@ -1,0 +1,328 @@
+{
+  "profile": {
+    "badge": {
+      "en": "ABOUT ME",
+      "bn": "আমার পরিচিতি"
+    },
+    "greeting": {
+      "en": "HELLO, I'M",
+      "bn": "আমি"
+    },
+    "name": {
+      "en": "DR. HASAN SHAHRIAR KALLOL",
+      "bn": "ডাঃ হাসান শাহরিয়ার কল্লোল"
+    },
+    "tagline": {
+      "en": "Associate Professor (Surgical Oncology) & Specialist Surgeon",
+      "bn": "সহযোগী অধ্যাপক (সার্জিক্যাল অনকোলজি) ও অনকোলজি বিশেষজ্ঞ"
+    },
+    "shortBio": {
+      "en": "I am a general and onco-surgeon. My areas of practice are benign & malignant breast diseases including oncoplastic breast surgery, Stomach cancer, Colon & rectal diseases including cancers, Soft tissue sarcoma and peritoneal malignancies.",
+      "bn": "I am a general and onco-surgeon. My areas of practice are benign & malignant breast diseases including oncoplastic breast surgery, Stomach cancer, Colon & rectal diseases including cancers, Soft tissue sarcoma and peritoneal malignancies."
+    },
+    "longBio": {
+      "en": "I am a general and onco-surgeon. My areas of practice are benign & malignant breast diseases including oncoplastic breast surgery, Stomach cancer, Colon & rectal diseases including cancers, Soft tissue sarcoma and peritoneal malignancies. I have been working at different sub specialties of surgery at different Medical college hospitals including Dhaka Medical College, Shaheed Suhrawardy Medical College, Mugda Medical College and Bangladesh Medical University in Bangladesh since 2005. I am a surgical fellow of Bangladesh College of Physicians & Surgeons. I have been awarded a fully funded Clinical fellowship by National Cancer Center Singapore on surgical oncology (which includes Advanced Gastro-intestinal, Pelvic peritoneal malignancy & Breast oncology) from October 2016 to April 2017. I have also done Clinical observership at Changi General Hospital Singapore on Colorectal Surgery in 2017 & 2018. I have completed MS (Surgical Oncology) from National Institute of Cancer Research & Hospital (NICRH) under Bangladesh Medical University. I am a Member of Royal College of Physicians & Surgeons of Glasgow (MRCPS) and a Fellow of American College of Surgeons (FACS). I have done clinical observersip in Surgical Oncology from MD Anderson Cancer Centre , Houston, USA & Orlando Health Cancer Institute, Florida, USA in October- November 2025. I have done a few other courses at home & abroad. I am involved in teaching of undergraduate & post graduate medical students. I bear a keen interest in research. I have a few publications in different national & international peer reviewed journals as well with some research ongoing. Patient care is the centre of my concern.",
+      "bn": "I am a general and onco-surgeon. My areas of practice are benign & malignant breast diseases including oncoplastic breast surgery, Stomach cancer, Colon & rectal diseases including cancers, Soft tissue sarcoma and peritoneal malignancies. I have been working at different sub specialties of surgery at different Medical college hospitals including Dhaka Medical College, Shaheed Suhrawardy Medical College, Mugda Medical College and Bangladesh Medical University in Bangladesh since 2005. I am a surgical fellow of Bangladesh College of Physicians & Surgeons. I have been awarded a fully funded Clinical fellowship by National Cancer Center Singapore on surgical oncology (which includes Advanced Gastro-intestinal, Pelvic peritoneal malignancy & Breast oncology) from October 2016 to April 2017. I have also done Clinical observership at Changi General Hospital Singapore on Colorectal Surgery in 2017 & 2018. I have completed MS (Surgical Oncology) from National Institute of Cancer Research & Hospital (NICRH) under Bangladesh Medical University. I am a Member of Royal College of Physicians & Surgeons of Glasgow (MRCPS) and a Fellow of American College of Surgeons (FACS). I have done clinical observersip in Surgical Oncology from MD Anderson Cancer Centre , Houston, USA & Orlando Health Cancer Institute, Florida, USA in October- November 2025. I have done a few other courses at home & abroad. I am involved in teaching of undergraduate & post graduate medical students. I bear a keen interest in research. I have a few publications in different national & international peer reviewed journals as well with some research ongoing. Patient care is the centre of my concern."
+    },
+    "stats": []
+  },
+  "education": [
+    {
+      "year": "2003",
+      "degree": {
+        "en": "MBBS",
+        "bn": "MBBS"
+      },
+      "institution": {
+        "en": "MBBS in 2003 from Dhaka Medical College, Dhaka, Bangladesh.",
+        "bn": "MBBS in 2003 from Dhaka Medical College, Dhaka, Bangladesh."
+      }
+    },
+    {
+      "year": "2015",
+      "degree": {
+        "en": "FCPS",
+        "bn": "FCPS"
+      },
+      "institution": {
+        "en": "FCPS (post graduate fellowship exit exam) in Surgery in January 2015 from Bangladesh College of physicians & surgeons (BCPS).",
+        "bn": "FCPS (post graduate fellowship exit exam) in Surgery in January 2015 from Bangladesh College of physicians & surgeons (BCPS)."
+      }
+    },
+    {
+      "year": "2016-2017",
+      "degree": {
+        "en": "Clinical Fellowship (Surgical Oncology)",
+        "bn": "Clinical Fellowship (Surgical Oncology)"
+      },
+      "institution": {
+        "en": "Clinical fellowship (Hands-on) in Surgical Oncology at National Cancer Centre Singapore (NCCS) under the supervision of Adj/A Professor Teo Ching Ching Melissa, Senior consultant & Head, Division of Surgical Oncology, NCCS from October 2016 to March 2017.",
+        "bn": "Clinical fellowship (Hands-on) in Surgical Oncology at National Cancer Centre Singapore (NCCS) under the supervision of Adj/A Professor Teo Ching Ching Melissa, Senior consultant & Head, Division of Surgical Oncology, NCCS from October 2016 to March 2017."
+      }
+    },
+    {
+      "year": "2017-2018",
+      "degree": {
+        "en": "Clinical Observership in Colorectal Surgery",
+        "bn": "Clinical Observership in Colorectal Surgery"
+      },
+      "institution": {
+        "en": "Clinical Observership in Colorectal Surgery at Changi General Hospital, Singapore in October 2017 to 29 October 2017 & February-March 2018 under Dr Ramesh Wijaya, Consultant, Colorectal Surgery.",
+        "bn": "Clinical Observership in Colorectal Surgery at Changi General Hospital, Singapore in October 2017 to 29 October 2017 & February-March 2018 under Dr Ramesh Wijaya, Consultant, Colorectal Surgery."
+      }
+    },
+    {
+      "year": "2019",
+      "degree": {
+        "en": "MRCPS (Glasgow)",
+        "bn": "MRCPS (Glasgow)"
+      },
+      "institution": {
+        "en": "MRCPS from the Royal College of Physicians & Surgeons of Glasgow, UK in July 2019.",
+        "bn": "MRCPS from the Royal College of Physicians & Surgeons of Glasgow, UK in July 2019."
+      }
+    },
+    {
+      "year": "2023",
+      "degree": {
+        "en": "MS (Surgical Oncology)",
+        "bn": "MS (Surgical Oncology)"
+      },
+      "institution": {
+        "en": "From Bangladesh Medical University (BMU), Dhaka, Bangladesh",
+        "bn": "From Bangladesh Medical University (BMU), Dhaka, Bangladesh"
+      }
+    },
+    {
+      "year": "2023",
+      "degree": {
+        "en": "Clinical Observership (Oncoplastic Breast Surgery)",
+        "bn": "Clinical Observership (Oncoplastic Breast Surgery)"
+      },
+      "institution": {
+        "en": "Clinical observership in oncoplastic breast surgery at Breast Unit of Whipscross University Hospital, London, UK",
+        "bn": "Clinical observership in oncoplastic breast surgery at Breast Unit of Whipscross University Hospital, London, UK"
+      }
+    },
+    {
+      "year": "2024",
+      "degree": {
+        "en": "FACS (USA)",
+        "bn": "FACS (USA)"
+      },
+      "institution": {
+        "en": "Fellowship of the American College of Surgeons",
+        "bn": "Fellowship of the American College of Surgeons"
+      }
+    },
+    {
+      "year": "2025",
+      "degree": {
+        "en": "Clinical observership in Surgical Oncology",
+        "bn": "Clinical observership in Surgical Oncology"
+      },
+      "institution": {
+        "en": "Clinical observership at MD Anderson Cancer Center, Houston, Texas, USA under Heather Lyu, Assistant Professor in the Department of Surgical Oncology at the University of Texas MD Anderson Cancer Center and Director of the Department of Surgical Oncology Clinical Research Informatics Program and Dr. Heather Lillemoe, Assistant Professor in the Department of Breast Surgical Oncology with a dual appointment in the Department of Surgical Oncology, Sarcoma Section in October 2025. Clinical observership at Orlando Health Cancer Institute, Florida, USA under Dr. Imran Siddiqui, board-certified surgical oncologist and chief of hepatopancreaticobiliary surgery at Orlando Health Cancer Institute in October- November 2025.",
+        "bn": "Clinical observership at MD Anderson Cancer Center, Houston, Texas, USA under Heather Lyu, Assistant Professor in the Department of Surgical Oncology at the University of Texas MD Anderson Cancer Center and Director of the Department of Surgical Oncology Clinical Research Informatics Program and Dr. Heather Lillemoe, Assistant Professor in the Department of Breast Surgical Oncology with a dual appointment in the Department of Surgical Oncology, Sarcoma Section in October 2025. Clinical observership at Orlando Health Cancer Institute, Florida, USA under Dr. Imran Siddiqui, board-certified surgical oncologist and chief of hepatopancreaticobiliary surgery at Orlando Health Cancer Institute in October- November 2025."
+      }
+    }
+  ],
+  "experience": [
+    {
+      "period": {
+        "en": "October 2016 - March 2017",
+        "bn": "October 2016 - March 2017"
+      },
+      "position": {
+        "en": "Clinical Fellow, Department of Surgical Oncology",
+        "bn": "Clinical Fellow, Department of Surgical Oncology"
+      },
+      "institution": {
+        "en": "National Cancer Centre Singapore",
+        "bn": "National Cancer Centre Singapore"
+      }
+    },
+    {
+      "period": {
+        "en": "November 2015 - February 2018",
+        "bn": "November 2015 - February 2018"
+      },
+      "position": {
+        "en": "Junior consultant, Department of Surgery",
+        "bn": "Junior consultant, Department of Surgery"
+      },
+      "institution": {
+        "en": "Shaheed Suhrawardy Medical College Hospital, Dhaka",
+        "bn": "Shaheed Suhrawardy Medical College Hospital, Dhaka"
+      }
+    },
+    {
+      "period": {
+        "en": "October 2019- November 2019",
+        "bn": "October 2019- November 2019"
+      },
+      "position": {
+        "en": "Junior consultant, Department of Surgery",
+        "bn": "Junior consultant, Department of Surgery"
+      },
+      "institution": {
+        "en": "300 Bedded General Hospital, Narayngonj",
+        "bn": "300 Bedded General Hospital, Narayngonj"
+      }
+    },
+    {
+      "period": {
+        "en": "December 2019 - July 2020",
+        "bn": "December 2019 - July 2020"
+      },
+      "position": {
+        "en": "Assistant Professor, Department of Surgery",
+        "bn": "Assistant Professor, Department of Surgery"
+      },
+      "institution": {
+        "en": "Mugda Medical College Hospital, Dhaka",
+        "bn": "Mugda Medical College Hospital, Dhaka"
+      }
+    },
+    {
+      "period": {
+        "en": "July 2020 - August 2023",
+        "bn": "July 2020 - August 2023"
+      },
+      "position": {
+        "en": "Assistant Professor , Department of Surgical Oncology",
+        "bn": "Assistant Professor , Department of Surgical Oncology"
+      },
+      "institution": {
+        "en": "National Institute of Cancer Research & Hospital, Dhaka",
+        "bn": "National Institute of Cancer Research & Hospital, Dhaka"
+      }
+    },
+    {
+      "period": {
+        "en": "August 2023 - June 2024",
+        "bn": "August 2023 - June 2024"
+      },
+      "position": {
+        "en": "Assistant Professor, Department of Surgery",
+        "bn": "Assistant Professor, Department of Surgery"
+      },
+      "institution": {
+        "en": "Colonel Malek Medical College, Manikgonj",
+        "bn": "Colonel Malek Medical College, Manikgonj"
+      }
+    },
+    {
+      "period": {
+        "en": "June 2024 - November 2025",
+        "bn": "June 2024 - November 2025"
+      },
+      "position": {
+        "en": "Assistant Professor , Department of Surgical Oncology",
+        "bn": "Assistant Professor , Department of Surgical Oncology"
+      },
+      "institution": {
+        "en": "National Institute of Cancer Research & Hospital (NICRH), Dhaka",
+        "bn": "National Institute of Cancer Research & Hospital (NICRH), Dhaka"
+      }
+    },
+    {
+      "period": {
+        "en": "November 2025 - till date",
+        "bn": "November 2025 - till date"
+      },
+      "position": {
+        "en": "Associate Professor, Department of Surgical Oncology",
+        "bn": "Associate Professor, Department of Surgical Oncology"
+      },
+      "institution": {
+        "en": "National Institute of Cancer Research & Hospital ( NICRH) , Dhaka",
+        "bn": "National Institute of Cancer Research & Hospital ( NICRH) , Dhaka"
+      }
+    }
+  ],
+  "conferences": [
+    {
+      "year": "2026",
+      "title": {
+        "en": "8-11 March",
+        "bn": "8-11 March"
+      },
+      "description": {
+        "en": "3rd SingHealth Peritoneal Surface Oncology Conference, organised by the Department of Sarcoma, Peritoneal and Rare Tumours (SPRinT) at the National Cancer Centre Singapore",
+        "bn": "3rd SingHealth Peritoneal Surface Oncology Conference, organised by the Department of Sarcoma, Peritoneal and Rare Tumours (SPRinT) at the National Cancer Centre Singapore"
+      }
+    },
+    {
+      "year": "2022",
+      "title": {
+        "en": "26-27 August",
+        "bn": "26-27 August"
+      },
+      "description": {
+        "en": "1st SingHealth Peritoneal Surface Oncology Conference organised by Department of Sarcoma, Peritoneal and Rare Tumours (SPRinT) of National Cancer Centre Singapore",
+        "bn": "1st SingHealth Peritoneal Surface Oncology Conference organised by Department of Sarcoma, Peritoneal and Rare Tumours (SPRinT) of National Cancer Centre Singapore"
+      }
+    },
+    {
+      "year": "2017",
+      "title": {
+        "en": "1 December",
+        "bn": "1 December"
+      },
+      "description": {
+        "en": "Bangladesh Breast Cancer Conference 2017 held on 1 December 2017 at Hotel Pan Pacific Sonargaon, Dhaka, Bangladesh. Organized by Bangladesh Breast Cancer Study Forum.",
+        "bn": "Bangladesh Breast Cancer Conference 2017 held on 1 December 2017 at Hotel Pan Pacific Sonargaon, Dhaka, Bangladesh. Organized by Bangladesh Breast Cancer Study Forum."
+      }
+    },
+    {
+      "year": "2017",
+      "title": {
+        "en": "6-7 October",
+        "bn": "6-7 October"
+      },
+      "description": {
+        "en": "5th Singapore Sarcoma Consortium Education And Research Meeting 2017 held on 6-7 October 2017 at Academia, SGH Campus, Singapore organized by National Cancer Centre Singapore.",
+        "bn": "5th Singapore Sarcoma Consortium Education And Research Meeting 2017 held on 6-7 October 2017 at Academia, SGH Campus, Singapore organized by National Cancer Centre Singapore."
+      }
+    },
+    {
+      "year": "2017",
+      "title": {
+        "en": "7-10 December",
+        "bn": "7-10 December"
+      },
+      "description": {
+        "en": "14th International Surgical Congress & SAARC Surgical Care Society Meeting 2017 held from 7-10 December 2017 in Dhaka, Bangladesh. Organized by Society of Surgeons of Bangladesh (SOSB).",
+        "bn": "14th International Surgical Congress & SAARC Surgical Care Society Meeting 2017 held from 7-10 December 2017 in Dhaka, Bangladesh. Organized by Society of Surgeons of Bangladesh (SOSB)."
+      }
+    }
+  ],
+  "memberships": [
+    {
+      "en": "Life Member, Society of Laparoscopic Surgeons of Bangladesh (SLSB)",
+      "bn": "Life Member, Society of Laparoscopic Surgeons of Bangladesh (SLSB)"
+    },
+    {
+      "en": "Life Member, Society of Surgeons of Bangladesh (SOSB)",
+      "bn": "Life Member, Society of Surgeons of Bangladesh (SOSB)"
+    },
+    {
+      "en": "Life Member, Association of Breast Surgeons of Bangladesh (ABSB)",
+      "bn": "Life Member, Association of Breast Surgeons of Bangladesh (ABSB)"
+    },
+    {
+      "en": "Life member, Bangladesh College of Physicians & Surgeons (BCPS)",
+      "bn": "Life member, Bangladesh College of Physicians & Surgeons (BCPS)"
+    },
+    {
+      "en": "General Member, Bangladesh Medical Association (BMA)",
+      "bn": "General Member, Bangladesh Medical Association (BMA)"
+    },
+    {
+      "en": "Member, Asian Peritoneal Surface Malignancy Group.",
+      "bn": "Member, Asian Peritoneal Surface Malignancy Group."
+    }
+  ],
+  "image": "about/doctor.png"
+}

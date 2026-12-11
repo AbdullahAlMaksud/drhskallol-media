@@ -1,0 +1,611 @@
+{
+  "slug": "breast-surgery",
+  "title": "Breast Surgery",
+  "shortDescription": "Breast-conserving surgery is surgery to remove the cancer as well as some surrounding normal tissue. Only the part of the breast containing the cancer is removed. How much breast is removed depends on where and how big the tumor is, as well as other factors. This surgery is also called a lumpectomy, quadrantectomy, partial mastectomy, or segmental mastectomy. Read More",
+  "sections": [
+    {
+      "title": "Mastectomy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "During a total (simple) mastectomy, the surgeon removes whole of the breast tissue, nipple, areola and skin overlying it. Newer mastectomy techniques may leave some parts of the breast, such as the skin or the nipple and allow for a more natural breast appearance following the procedure. This is also known as skin-sparing or Nipple sparing mastectomy."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast0.png",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "Why it's done?"
+        },
+        {
+          "type": "paragraph",
+          "text": "A mastectomy is used to remove all breast tissue if you have breast cancer or are at very high risk of developing it. You may have a mastectomy to remove one breast (unilateral mastectomy) or both breasts (bilateral mastectomy)."
+        },
+        {
+          "type": "heading",
+          "text": "Mastectomy for breast cancer treatment"
+        },
+        {
+          "type": "paragraph",
+          "text": "A mastectomy may be a treatment option for many types of breast cancer, including:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ductal carcinoma in situ (DCIS), or noninvasive breast cancer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Stages I and II (early-stage) breast cancer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Stage III (locally advanced) breast cancer — after chemotherapy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inflammatory breast cancer — after chemotherapy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Paget's disease of the breast"
+        },
+        {
+          "type": "paragraph",
+          "text": "Locally recurrent breast cancer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Your doctor may recommend a mastectomy instead of a lumpectomy plus radiation if:"
+        },
+        {
+          "type": "paragraph",
+          "text": "You have two or more tumors in separate areas of the breast."
+        },
+        {
+          "type": "paragraph",
+          "text": "You have widespread or malignant-appearing calcium deposits (microcalcifications) throughout the breast that have been determined to be cancer after a breast biopsy."
+        },
+        {
+          "type": "paragraph",
+          "text": "You've previously had radiation treatment to the breast region and the breast cancer has recurred in the breast."
+        },
+        {
+          "type": "paragraph",
+          "text": "You're pregnant and radiation creates an unacceptable risk to your unborn child."
+        },
+        {
+          "type": "paragraph",
+          "text": "You've had a lumpectomy, but cancer is still present at the edges (margin) of the operated area and there is concern about cancer extending to elsewhere in the breast."
+        },
+        {
+          "type": "paragraph",
+          "text": "You carry a gene mutation that gives you a high risk of developing a second cancer in your breast."
+        },
+        {
+          "type": "paragraph",
+          "text": "You have a large tumor relative to the overall size of your breast. You may not have enough healthy tissue left after a lumpectomy to achieve an acceptable cosmetic result."
+        },
+        {
+          "type": "paragraph",
+          "text": "You have a connective tissue disease, such as scleroderma or lupus, and may not tolerate the side effects of radiation to the skin."
+        },
+        {
+          "type": "heading",
+          "text": "Mastectomy to prevent breast cancer"
+        },
+        {
+          "type": "paragraph",
+          "text": "You might also consider a mastectomy if you don't have breast cancer, but have a very high risk of developing the disease. A preventive (prophylactic) or risk-reducing mastectomy involves removing both of your breasts and significantly reduces your risk of developing breast cancer in the future. A prophylactic mastectomy is reserved for those with a very high risk of breast cancer, which is determined by a strong family history of breast cancer or the presence of certain genetic mutations that increase the risk of breast cancer."
+        }
+      ]
+    },
+    {
+      "title": "Breast-conserving Surgery (Lumpectomy)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Breast-conserving surgery (BCS) removes the cancer while leaving as much normal breast as possible. Usually, some surrounding healthy tissue and lymph nodes also are removed. Breast-conserving surgery is sometimes called lumpectomy, quadrantectomy, partial mastectomy, or segmental mastectomy depending on how much tissue is removed."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast1.png",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "Who can have breast-conserving surgery?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Breast-conserving surgery (BCS) is a good option for many women with early-stage cancers. The main advantage is that a woman keeps most of her breast. However, most women will also need radiation therapy, given by a radiation oncologist (a doctor who specializes in radiation)."
+        },
+        {
+          "type": "paragraph",
+          "text": "BCS might be a good option if you:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Are concerned about losing a breast"
+        },
+        {
+          "type": "paragraph",
+          "text": "Are willing to have radiation therapy and are able to get to the appointments (if you need help getting to and from your appointments see Road to Recovery)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Have not already had that breast treated with radiation therapy or BCS"
+        },
+        {
+          "type": "paragraph",
+          "text": "Have only one area of cancer in the breast, or multiple areas in one quadrant (multifocal) that are close enough to be removed together without changing the look of the breast too much"
+        },
+        {
+          "type": "paragraph",
+          "text": "Have a tumor smaller than 5 cm (2 inches), that is also small relative to the size of the breast"
+        },
+        {
+          "type": "paragraph",
+          "text": "Are not pregnant or, if pregnant, will not need radiation therapy immediately (to avoid risking harm to the fetus)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not have a gene mutation (change) such as a BRCA or ATM mutation, which might increase your chance of a second breast cancer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not have certain serious connective tissue diseases such as scleroderma or Sjögren's syndrome, which may make you very sensitive to the side effects of radiation therapy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not have inflammatory breast cancer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not have positive margins"
+        },
+        {
+          "type": "heading",
+          "text": "Possible side effects of breast-conserving surgery"
+        },
+        {
+          "type": "paragraph",
+          "text": "As with all operations, bleeding and infection at the surgery site are possible. Other side effects of breast-conserving surgery can include:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pain or tenderness or a \"tugging\" sensation in the breast"
+        },
+        {
+          "type": "paragraph",
+          "text": "Temporary swelling of the breast"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hard scar tissue and/or a dimple that forms at the surgical site"
+        },
+        {
+          "type": "paragraph",
+          "text": "Swelling of the breast from a collection of fluid (seroma) that might need to be drained"
+        },
+        {
+          "type": "paragraph",
+          "text": "Change in the shape of the breast"
+        },
+        {
+          "type": "paragraph",
+          "text": "Neuropathic (nerve) pain (sometimes described as burning or shooting pain) in the chest wall, armpit, and/or arm that doesn’t go away over time. This can also happen in mastectomy patients and is called post-mastectomy pain syndrome or PMPS."
+        },
+        {
+          "type": "paragraph",
+          "text": "If axillary lymph nodes are also removed, other side effects such as lymphedema may occur."
+        },
+        {
+          "type": "heading",
+          "text": "Was all the cancer removed?"
+        },
+        {
+          "type": "paragraph",
+          "text": "During BCS, the surgeon will try to remove all the cancer, plus some surrounding normal tissue. This can sometimes be difficult depending on where the cancer is located in your breast. During (sometimes) and after surgery, a doctor, called a pathologist, will look closely at the tissue that was removed in the lab. If the pathologist finds no invasive cancer cells at any of the edges of the removed tissue, it is said to have negative or clear margins. For women with DCIS, at least 2mm (0.08 inches) of normal tissue between the cancer and the edge of the removed tissue is preferred. If DCIS cancer cells are found near the edges of the tissue (within the 2mm), it is said to have a close margin. If cancer (invasive or DCIS) cells are found at the edge of the tissue, it is said to have a positive margin. Having a positive margin means that some cancer cells may still be in the breast after surgery, so the surgeon often needs to go back and remove more tissue. This operation is called a re-excision. If cancer cells are still found at the edges of the removed tissue after the second surgery, a mastectomy might be needed"
+        }
+      ]
+    },
+    {
+      "title": "Oncoplastic breast surgery",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This is surgery of breast cancer where plastic surgical techniques are used to improve cosmetic outcomes in breast conservation surgery. It brings in better cosmesis in terms of symmetry, nipple position, cleavage and overall outlook. Integrating oncoplastic techniques into breast conservation surgery can allow wider excision, expanding the limits of breast conservation in some cases, while preventing some of the cosmetic deformities."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast9.png",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "Oncoplastic surgery of the breast is an innovative approach to the treatment of breast cancer. The word ‘oncoplastic’ is derived from the Greek words ‘onco’ (tumour) and ‘plastic’ (to mould). The concept encompasses the use of plastic surgical techniques in order to reshape the remaining breast or reconstruct the breast after appropriate wide excision of the breast cancer. The result is “seamless” specialist breast cancer surgery in which removal of the cancer is merged with reconstruction. This obviously requires very careful planning, and the delicate balancing of oncological needs with aesthetic aims."
+        }
+      ]
+    },
+    {
+      "title": "Wire guided excision of non-palpable breast lump",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A wide local excision is the surgical removal of a tumor, mass or suspicious tissue along with a surrounding margin of normal tissue. But sometimes the tumour may be impalpable at presentation or after neo adjuvant chemotherapy. These tumors within the breast may be located under image guidance and marked by inserting a wire into the breast tissue with a hook at its tip in the region of the abnormality. This helps to guide your surgeon in performing the local excision."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast2.png",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "What is a Breast Hookwire Localisation?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mammography, ultrasound and magnetic resonance imaging (MRI) scan images or pictures sometimes show abnormalities in the breast that cannot be felt by a doctor. If the abnormality is to be surgically removed, it is necessary to place a fine wire, called a hookwire, in the breast with its tip at the site of the abnormality. This acts as a marker during surgery and enables the surgeon to remove the correct area of breast tissue. The hookwire is inserted to guide the removal of both benign (non-cancerous) and malignant (cancerous) abnormalities. The wire is called a hookwire because there is a tiny hook at the end, which keeps it in position. Breast Hookwire Localisation is done using local anaesthetic to numb the breast in the area where the hookwire is to be inserted."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast10.png",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "Indications"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hook wire guided wide local excision is usually performed on breast lesions that cannot be clinically detected or felt but are identified on imaging studies."
+        },
+        {
+          "type": "heading",
+          "text": "Procedure"
+        },
+        {
+          "type": "paragraph",
+          "text": "The method of imaging such as mammography, ultrasound or MRI is first selected depending on which one shows the lesion clearly and is ideal for you. The identified region of the breast is sterilized and numbed with local anesthetic. Under image guidance, a fine needle is inserted into the breast tissue to reach the region of the abnormality. The hook wire is then passed through the needle until its tip is within the tumor. The needle is then removed leaving the wire in place. Further imaging is obtained to verify the position of the tip of the wire. The external part of the wire is then taped to the skin. Later a wide local excision is carried out using the hook wire as reference and the lesion is removed along with the wire. Localization of the tumor and placement of the hook wire takes approximately 30-45 minutes."
+        },
+        {
+          "type": "heading",
+          "text": "Post-Procedure Care"
+        },
+        {
+          "type": "paragraph",
+          "text": "Following the procedure, you may have some soreness for which pain medication is prescribed. The scar produced is usually small. A well-fitted, comfortable bra must be worn for support. Exercises are recommended to avoid stiffness of the shoulder and back muscles. Your doctor may suggest a course of radiotherapy or chemotherapy to destroy any unseen cancer cells."
+        },
+        {
+          "type": "heading",
+          "text": "Risks and complications"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shifting or dislodgement of the wire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Breakage of the wire leaving fragments in the breast after surgery."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reaction to anesthetic or contrast agent used during imaging."
+        },
+        {
+          "type": "paragraph",
+          "text": "General complications such as bleeding, swelling, infection and nerve injury."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hook wire guided wide local excision helps identify and remove suspicious lesions in the breast that are unable to be felt. The excised tissue is examined in the laboratory and your doctor will inform you of the results."
+        }
+      ]
+    },
+    {
+      "title": "Axillary clearance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In this procedure, anywhere from about 10 to 40 (though usually less than 20) lymph nodes are removed from the area under the arm (axilla) and checked for cancer spread. ALND is usually done at the same time as a mastectomy or breast-conserving surgery (BCS), but it can be done in a second operation."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast3.png",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "ALND may be needed"
+        },
+        {
+          "type": "paragraph",
+          "text": "If a previous SLNB has shown 3 or more of the underarm lymph nodes have cancer cells"
+        },
+        {
+          "type": "paragraph",
+          "text": "If swollen underarm or collarbone lymph nodes can be felt before surgery or seen on imaging tests and a FNA or core needle biopsy shows cancer"
+        },
+        {
+          "type": "paragraph",
+          "text": "If the cancer has grown large enough to extend outside the lymph node(s)"
+        },
+        {
+          "type": "paragraph",
+          "text": "If the SLNB is positive for cancer cells after chemotherapy was given to shrink the tumor before surgery"
+        },
+        {
+          "type": "heading",
+          "text": "Lymphedema"
+        },
+        {
+          "type": "paragraph",
+          "text": "A possible long-term effect of lymph node surgery is swelling in the arm or chest called lymphedema. Because any excess fluid in the arms normally travels back into the bloodstream through the lymph system, removing the lymph nodes sometimes blocks drainage from the arm, causing this fluid to build up."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast4.png",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "Illustration showing an arm with lymphedema swelling, an unaffected arm and an arm with a compression garment used to help control lymphedema Lymphedema is less common after a sentinel lymph node biopsy (SLNB) than an axillary lymph node dissection (ALND). The risk is thought to be in the range of 5% to 17% in women who have a SLNB and around 20% to 30% in women who have an ALND. It may be more common if radiation is given after surgery or in women who are obese. Sometimes the swelling lasts for only a few weeks and then goes away. But in some women, it lasts a long time. If your arm is swollen, tight, or painful after lymph node surgery, be sure to tell someone on your cancer care team right away."
+        },
+        {
+          "type": "heading",
+          "text": "Limited arm and shoulder movement"
+        },
+        {
+          "type": "paragraph",
+          "text": "You might also have limited movement in your arm and shoulder after surgery. This is more common after ALND than SLNB. Your doctor may advise exercises to help keep you from having long-lasting problems (a frozen shoulder). Some women notice a rope-like structure that begins under the arm and can extend down toward the elbow. This is sometimes called axillary web syndrome or lymphatic cording. It is more common after ALND than SLNB. Symptoms may not appear for weeks or even months after surgery. It can cause pain and limit movement of the arm and shoulder. This often goes away without treatment, although some women may find physical therapy helpful."
+        },
+        {
+          "type": "heading",
+          "text": "Numbness"
+        },
+        {
+          "type": "paragraph",
+          "text": "Numbness of the skin on the upper, inner arm is a common side effect because the nerve that controls sensation (feeling) here travels through the lymph node area"
+        }
+      ]
+    },
+    {
+      "title": "Sentinel lymph node biopsy (SLNB)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "It is a technique developed in recent years to determine if breast cancer has spread to the lymph nodes in the axilla (armpit). The sentinel lymph nodes (SLN) are the first few lymph nodes that the lymph ducts drain into. The surgeon injects a blue dye or a radioactive dye or both into the area of the primary tumour site or just beneath the nipple- areola complex."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast5.png",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "The dye makes a map pattern of lymphatic fluid. The blue staining of the lymph tissue and the use of a special scanner identify the SLN. The SLN can be taken out and examine by a pathologist during surgery. If an SLN is tested negative for cancer cells, no further axillary lymph node dissection is done. Again, if an SLN is tested positive for cancer cells, an axillary clearance of lymph nodes or axillary irradiation (in some cases) will be carried out. If cancer is found in the sentinel node(s) later, the surgeon may recommend an ALND at a later time to check more nodes for cancer. Studies have shown, however, that in some cases it may be safe to leave the rest of the lymph nodes behind. This is based on certain factors, such as the size of the breast tumor, what type of surgery is used to remove the tumor, and what treatment is planned after surgery, among other things. Based on the studies that have looked at this, skipping the ALND may be an option for:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Women with tumors 5 cm (2 inches) or smaller who have no more than 2 positive sentinel lymph nodes, are having breast-conserving surgery followed by radiation, and did not get any chemotherapy before surgery."
+        },
+        {
+          "type": "paragraph",
+          "text": "Women who have lymph nodes with a very small amount of cancer (no more than 2.0mm) and are having a mastectomy"
+        },
+        {
+          "type": "paragraph",
+          "text": "If there is no cancer in the sentinel node(s), it's very unlikely that the cancer has spread to other lymph nodes, so no further lymph node surgery will be needed."
+        }
+      ]
+    },
+    {
+      "title": "Michrodochectomy (Single duct excision)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Microdochectomy is a surgical procedure in which a single duct is removed from the nipple areolar complex. It is usually undertaken when a patient has nipple discharge from a single duct. The patient will be asked not squeeze the nipple before attending the operating theatre."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast6.png",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "After informed consent the patient will be placed under a general anaesthetic and a small probe/ wire will be passed into the discharging duct. An incision will be made around the areola and the single offending duct will be excised. The wound will be closed with absorbable sutures and a small waterproof dressing will be placed over the incision."
+        },
+        {
+          "type": "heading",
+          "text": "Possible complications"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wound infection requiring antibiotics."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bleeding is uncommon, however bruising can occur."
+        },
+        {
+          "type": "paragraph",
+          "text": "A reduction in nipple sensation and"
+        },
+        {
+          "type": "paragraph",
+          "text": "A change to the contour of the nipple and areolar complex."
+        },
+        {
+          "type": "paragraph",
+          "text": "Loss of skin over the nipple (rarely)."
+        },
+        {
+          "type": "paragraph",
+          "text": "The aim is to remove a single duct only. The duct that is excised will be sent to a specialist breast pathologist to determine if there is any cause ( eg- papilloma – a small growth, inside the duct) for the nipple discharge."
+        }
+      ]
+    },
+    {
+      "title": "Macrodochectomy (Major duct excision)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Macrodochectomy is a surgical procedure in which all the ducts are removed from the nipple areola complex. It is usually undertaken when a patient has nipple discharge from multiple ducts."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast7.png",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "Indications"
+        },
+        {
+          "type": "paragraph",
+          "text": "Patients who have discharge from multiple ducts"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inverted nipples"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chronic infection beneath the nipples affecting the ducts"
+        },
+        {
+          "type": "paragraph",
+          "text": "Patients that have ongoing persisting nipple discharge post microdochectomy."
+        },
+        {
+          "type": "paragraph",
+          "text": "This procedure is usually performed as a day case. There are approximately 12-15 ducts opening onto the surface of the nipple and some diseases will affect all of the breast ducts."
+        },
+        {
+          "type": "paragraph",
+          "text": "The operation is performed under a general anaesthetic. A small incision around the areola (the line between the brown area of the nipple and the remaining skin of the breast) is made and all of the ducts are removed and sent for pathological assessment. The wound is closed with absorbable sutures. Approximately 1 in 3 patients after removal of the ducts from the nipple will have lost sensation to the nipple (numbness). This is more common in women who have had the procedure performed for infection. The symptom of nipple discharge will rarely recur. However, if the operation is performed for eversion (perhaps to correct an inverted nipple) about 10% of these patients will have recurrence of the inversion. Infection of the duct is common in smokers and continuation of smoking can contribute to recurrence of the problem. Breastfeeding is not possible after total duct excision. There are no concerns if a patient becomes pregnant post operatively. The breasts may feel slightly engorged but they will settle after delivery of the baby."
+        },
+        {
+          "type": "heading",
+          "text": "Complications"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bleeding and bruising can occur post operatively. However, it is uncommon for patients to be returned to the operating theatre to drain a haematoma."
+        },
+        {
+          "type": "paragraph",
+          "text": "Antibiotics will be given during the procedure and postoperatively to reduce the risk of infection. However, despite this a small number of women will get an infection postoperatively. The probability of this occurring is more common if the procedure is being performed for chronic nipple infection."
+        },
+        {
+          "type": "paragraph",
+          "text": "Occasionally, patients can develop a seroma after the surgery. This is natural fluid secreted by the breast tissue in the cavity where the surgery has been performed and occasionally a needle and syringe will be required to aspirate the fluid postoperatively."
+        },
+        {
+          "type": "paragraph",
+          "text": "There is always a probability of loss of skin over the nipple with nipple surgery as the blood supply to the nipple can be damaged at the time of surgery which can lead to loss of the nipple."
+        },
+        {
+          "type": "paragraph",
+          "text": "A small scab will occasionally develop over the surface of the nipple and once it separates off the skin, new skin will grow under this."
+        }
+      ]
+    },
+    {
+      "title": "Breast tissue marker placement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A tissue marker is a very small object that is inserted into the breast either at the time of a biopsy, or to mark a previously diagnosed abnormality. There are a number of different types of markers available. There are different materials used in the various markers that are available and the markers come in a variety of shapes. Different shapes are useful if there are multiple areas to be marked in the same breast."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast11.png",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "Why do I need a \"tissue marker\" or \"clip\" inserted into my breast?"
+        },
+        {
+          "type": "paragraph",
+          "text": "There are various reasons for marker insertion. When a biopsy is performed, a marker may be inserted if the area of concern is small and could possibly be fully removed during the biopsy. The marker will then be visible if further imaging or procedures are required in the future."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sometimes a biopsy is performed with ultrasound and a marker is inserted. A mammogram is then performed to check if the abnormality visible on ultrasound can be seen with a mammogram. Alternatively, it will show where the ultrasound abnormality is if the mammogram appears normal."
+        },
+        {
+          "type": "paragraph",
+          "text": "When a marker clip is seen on subsequent mammograms it shows the radiologist where a biopsy has been previously performed and prevents repeated biopsies of the same abnormality."
+        },
+        {
+          "type": "paragraph",
+          "text": "Finally, some women with a diagnosed cancer are now having chemotherapy before surgery. In this instance, a marker is placed in the cancer or in an abnormal lymph node, as these may respond to the treatment and be too small to locate on imaging at a later date. Should the cancer largely disappear with chemotherapy, the marker will enable us to identify where it was with further imaging when the time comes to remove it surgically."
+        },
+        {
+          "type": "paragraph",
+          "text": "Marker placement is now very much standard practice when indicated."
+        },
+        {
+          "type": "heading",
+          "text": "Will I feel the marker?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Usually markers are not able to be felt, however, very rarely they may be felt if they are just beneath the skin surface."
+        },
+        {
+          "type": "heading",
+          "text": "Can the marker move?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The marker is designed to attach to the breast tissue to prevent it from moving and usually this works. When they are inserted under mammography there is a small chance they will move when the breast is released from the mammographic unit. This is a recognised complication known as the 'concertina effect'. The radiologist will review pre and post clip placement imaging and can address this issue if it occurs. The only other time the marker clip may appear to have moved is when the clip is in a large bruise (haematoma) which is liquid. As this is absorbed and resolves itself, the marker may appear to move. The marker will not travel to other parts of the body."
+        },
+        {
+          "type": "heading",
+          "text": "Can I have an MRI when I have a marker clip in my breast?"
+        },
+        {
+          "type": "paragraph",
+          "text": "There is no problem with having an MRI of the breast or any other body part with a marker clip. In fact, markers can be inserted at the time a biopsy is performed in the MRI unit if required. The markers are all MRI compatible. You will be provided with the relevant details of your marker clip to give to your MRI technologist should you require other MRI scans."
+        },
+        {
+          "type": "heading",
+          "text": "How does the marker get removed?"
+        },
+        {
+          "type": "paragraph",
+          "text": "There is generally no need to have the marker removed. If the biopsy sample proves to be benign (not cancerous) the clip can simply remain in the breast. If surgery is required to remove the abnormality the marker will also be removed. In some circumstances we may need to localise the abnormality and/or the marker clip with a hookwire prior to surgery."
+        }
+      ]
+    },
+    {
+      "title": "Breast core biopsy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A breast core biopsy is a procedure to remove a sample of breast tissue for testing. The tissue sample is sent to a lab, where doctors who specialize in analyzing blood and body tissue (pathologists) examine the tissue sample and provide a diagnosis."
+        },
+        {
+          "type": "image",
+          "url": "services/breast-surgery/breast8.png",
+          "alt": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "A breast biopsy might be recommended if you have a suspicious area in your breast, such as a breast lump or other signs and symptoms of breast cancer. It can also be used to investigate unusual findings on a mammogram, ultrasound or other breast exam."
+        },
+        {
+          "type": "paragraph",
+          "text": "The results of a breast biopsy can show whether the area in question is breast cancer or if it's not cancerous. The pathology report from the breast biopsy can help your doctor determine whether you need additional surgery or other treatment."
+        }
+      ]
+    }
+  ],
+  "bannerImage": "services/breast-surgery/breast0.png",
+  "order": 1
+}

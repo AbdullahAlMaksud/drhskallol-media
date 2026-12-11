@@ -1,0 +1,111 @@
+{
+  "slug": "sarcoma-surgery",
+  "title": "Sarcoma Surgery",
+  "shortDescription": "Surgery is commonly used to treat soft tissue sarcomas. Depending on the site and size of a sarcoma, surgery might be able to remove the cancer. The goal of surgery is to remove the entire tumor along with at least 1 to 2 cm (less than an inch) of the normal tissue around it. Read More",
+  "sections": [
+    {
+      "title": "Soft tissue sarcoma",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Soft tissue sarcoma (STS) is a broad term for cancers that start in soft tissues (muscle, tendons, fat, lymph and blood vessels, and nerves). These cancers can develop anywhere in the body but are found mostly in the arms, legs, chest, and abdomen."
+        },
+        {
+          "type": "paragraph",
+          "text": "STS is a rare malignant tumour comprising near about 1% of the adult malignancies. It has got more than hundred subtypes. Hence, it needs multidisciplinary approach and adequate expertise for proper management. Common site of metastases is lungs."
+        },
+        {
+          "type": "heading",
+          "text": "Symptoms"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Swelling at any part of the body mostly at upper and lower limbs – commonest symptom"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Pain is not that common"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Ulceration over the swelling"
+        },
+        {
+          "type": "heading",
+          "text": "Investigation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imaging"
+        },
+        {
+          "type": "paragraph",
+          "text": "· Local MRI – to assess the origin and extent of the tumor."
+        },
+        {
+          "type": "paragraph",
+          "text": "· CT scan of the chest – to find out any spread to the lungs"
+        },
+        {
+          "type": "paragraph",
+          "text": "· CT/MR angiogram – to see blood vessel involvement"
+        },
+        {
+          "type": "paragraph",
+          "text": "Biopsy & immunohistochemistry"
+        },
+        {
+          "type": "paragraph",
+          "text": "It is very important to establish the diagnosis and find out the type of sarcoma. As treatment options are different for different types of sarcoma. Without immunohistochemistry the treatment of sarcoma is incomplete."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is also important that the primary surgeon takes the biopsy as the biopsy tract has to be removed during the surgery."
+        },
+        {
+          "type": "image",
+          "url": "services/sarcoma-surgery/sarcoma.jpg",
+          "alt": ""
+        },
+        {
+          "type": "heading",
+          "text": "Treatment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Treatment is decided at multi-disciplinary tumour board. It modality of treatment depends on the sarcoma type. The options are surgery, radiation therapy, chemotherapy, targeted therapy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Surgery"
+        },
+        {
+          "type": "paragraph",
+          "text": "The keystone of the treatment. Wide excision including adequate free margin is a must. This is sometimes very complex surgery and needs involvement of onco-surgeons, orthopaedic oncologists, plastic surgeons and vascular surgeons."
+        },
+        {
+          "type": "paragraph",
+          "text": "Radiation therapy"
+        },
+        {
+          "type": "paragraph",
+          "text": "It is given after surgery."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chemotherapy"
+        },
+        {
+          "type": "paragraph",
+          "text": "It is given before (neoadjuvant) or after surgery (adjuvant) as per the tumour type. The chemo drugs will be chosen by."
+        },
+        {
+          "type": "paragraph",
+          "text": "A case study"
+        }
+      ]
+    }
+  ],
+  "bannerImage": "services/sarcoma-surgery/sarcoma.jpg",
+  "order": 4
+}

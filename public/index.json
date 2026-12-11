@@ -1,0 +1,19 @@
+{
+  "source": "https://drhskallol.com/",
+  "baseUrl": "https://raw.githubusercontent.com/AbdullahAlMaksud/drhskallol-monorepo/codex/media-assets/public",
+  "modules": {
+    "about": "about/index.json",
+    "services": [
+      "services/breast-surgery/index.json",
+      "services/stomach-surgery/index.json",
+      "services/colorectal-surgery/index.json",
+      "services/sarcoma-surgery/index.json",
+      "services/endoscopy/index.json",
+      "services/cytoreductive-surgery/index.json"
+    ],
+    "articles": "articles/index.json",
+    "gallery": "gallery/index.json",
+    "videos": "videos/index.json",
+    "publications": "publications/index.json"
+  }
+}
