@@ -14,6 +14,7 @@
     "articles": "articles/index.json",
     "gallery": "gallery/index.json",
     "videos": "videos/index.json",
-    "publications": "publications/index.json"
+    "publications": "publications/index.json",
+    "ui": "ui/index.json"
   }
 }

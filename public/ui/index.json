@@ -1,0 +1,18 @@
+[
+  {
+    "sourceUrl": "project:ui/hero-bg.png",
+    "key": "ui/hero-bg.png",
+    "url": "https://raw.githubusercontent.com/AbdullahAlMaksud/drhskallol-media/codex/media-assets/public/ui/hero-bg.png",
+    "status": 200,
+    "bytes": 1203070,
+    "sha256": "bb1c83fb27062b7738608a520d001f9b42621fbfa937be0d3e91f76d7439c458"
+  },
+  {
+    "sourceUrl": "project:ui/logo.png",
+    "key": "ui/logo.png",
+    "url": "https://raw.githubusercontent.com/AbdullahAlMaksud/drhskallol-media/codex/media-assets/public/ui/logo.png",
+    "status": 200,
+    "bytes": 3256,
+    "sha256": "09e9149421a3c800b3bfb681c2670ac37251030e25715bfa4692ad99eeb23451"
+  }
+]
